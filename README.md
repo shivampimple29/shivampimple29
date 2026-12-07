@@ -261,7 +261,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/openai-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/tech/openai-light.svg">
-    <img src="./assets/tech/openai-dark.svg" alt="OpenAI" width="68" height="78">
+    <img src="./assets/tech/openai-dark.svg" alt="ChatGPT" width="68" height="78">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/gemini-dark.svg">
@@ -277,6 +277,16 @@
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/faiss-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/tech/faiss-light.svg">
     <img src="./assets/tech/faiss-dark.svg" alt="FAISS" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/colab-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/colab-light.svg">
+    <img src="./assets/tech/colab-dark.svg" alt="Google Colab" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/anaconda-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/anaconda-light.svg">
+    <img src="./assets/tech/anaconda-dark.svg" alt="Anaconda" width="68" height="78">
   </picture>
 </p>
 
