@@ -79,9 +79,9 @@
     <img src="./assets/tech/javascript-dark.svg" alt="JavaScript" width="68" height="78">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/bootstrap-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/bootstrap-light.svg">
-    <img src="./assets/tech/bootstrap-dark.svg" alt="Bootstrap" width="68" height="78">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/typescript-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/typescript-light.svg">
+    <img src="./assets/tech/typescript-dark.svg" alt="TypeScript" width="68" height="78">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/tailwindcss-dark.svg">
@@ -89,13 +89,43 @@
     <img src="./assets/tech/tailwindcss-dark.svg" alt="Tailwind CSS" width="68" height="78">
   </picture>
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/bootstrap-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/bootstrap-light.svg">
+    <img src="./assets/tech/bootstrap-dark.svg" alt="Bootstrap" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/materialui-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/materialui-light.svg">
+    <img src="./assets/tech/materialui-dark.svg" alt="Material UI" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/vite-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/vite-light.svg">
+    <img src="./assets/tech/vite-dark.svg" alt="Vite" width="68" height="78">
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/ejs-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/tech/ejs-light.svg">
     <img src="./assets/tech/ejs-dark.svg" alt="EJS" width="68" height="78">
   </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/postcss-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/postcss-light.svg">
+    <img src="./assets/tech/postcss-dark.svg" alt="PostCSS" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/fontawesome-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/fontawesome-light.svg">
+    <img src="./assets/tech/fontawesome-dark.svg" alt="Font Awesome" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/googlefonts-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/googlefonts-light.svg">
+    <img src="./assets/tech/googlefonts-dark.svg" alt="Google Fonts" width="68" height="78">
+  </picture>
 </p>
 
-### ⚙️ Backend
+### ⚙️ Backend & Databases
 
 <p align="left">
   <picture>
@@ -109,15 +139,55 @@
     <img src="./assets/tech/express-dark.svg" alt="Express" width="68" height="78">
   </picture>
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/fastapi-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/fastapi-light.svg">
+    <img src="./assets/tech/fastapi-dark.svg" alt="FastAPI" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/flask-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/flask-light.svg">
+    <img src="./assets/tech/flask-dark.svg" alt="Flask" width="68" height="78">
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/rest-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/tech/rest-light.svg">
     <img src="./assets/tech/rest-dark.svg" alt="REST" width="68" height="78">
   </picture>
-</p>
-
-### 🗄️ Databases
-
-<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/graphql-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/graphql-light.svg">
+    <img src="./assets/tech/graphql-dark.svg" alt="GraphQL" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/mongoose-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/mongoose-light.svg">
+    <img src="./assets/tech/mongoose-dark.svg" alt="Mongoose" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/passport-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/passport-light.svg">
+    <img src="./assets/tech/passport-dark.svg" alt="Passport.js" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/joi-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/joi-light.svg">
+    <img src="./assets/tech/joi-dark.svg" alt="Joi" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/helmet-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/helmet-light.svg">
+    <img src="./assets/tech/helmet-dark.svg" alt="Helmet" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/jwt-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/jwt-light.svg">
+    <img src="./assets/tech/jwt-dark.svg" alt="JWT" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/oauth-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/oauth-light.svg">
+    <img src="./assets/tech/oauth-dark.svg" alt="OAuth" width="68" height="78">
+  </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/mongodb-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/tech/mongodb-light.svg">
@@ -128,46 +198,91 @@
     <source media="(prefers-color-scheme: light)" srcset="./assets/tech/mysql-light.svg">
     <img src="./assets/tech/mysql-dark.svg" alt="MySQL" width="68" height="78">
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/schema-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/schema-light.svg">
-    <img src="./assets/tech/schema-dark.svg" alt="Schema" width="68" height="78">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/crud-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/crud-light.svg">
-    <img src="./assets/tech/crud-dark.svg" alt="CRUD" width="68" height="78">
-  </picture>
 </p>
 
-### 🧠 DSA
+### 🤖 AI & ML
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/c-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/c-light.svg">
-    <img src="./assets/tech/c-dark.svg" alt="C" width="68" height="78">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/python-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/python-light.svg">
+    <img src="./assets/tech/python-dark.svg" alt="Python" width="68" height="78">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/java-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/java-light.svg">
-    <img src="./assets/tech/java-dark.svg" alt="Java" width="68" height="78">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/jupyter-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/jupyter-light.svg">
+    <img src="./assets/tech/jupyter-dark.svg" alt="Jupyter" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/numpy-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/numpy-light.svg">
+    <img src="./assets/tech/numpy-dark.svg" alt="NumPy" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/pandas-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/pandas-light.svg">
+    <img src="./assets/tech/pandas-dark.svg" alt="Pandas" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/scikitlearn-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/scikitlearn-light.svg">
+    <img src="./assets/tech/scikitlearn-dark.svg" alt="Scikit-learn" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/pytorch-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/pytorch-light.svg">
+    <img src="./assets/tech/pytorch-dark.svg" alt="PyTorch" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/tensorflow-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/tensorflow-light.svg">
+    <img src="./assets/tech/tensorflow-dark.svg" alt="TensorFlow" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/keras-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/keras-light.svg">
+    <img src="./assets/tech/keras-dark.svg" alt="Keras" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/matplotlib-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/matplotlib-light.svg">
+    <img src="./assets/tech/matplotlib-dark.svg" alt="Matplotlib" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/seaborn-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/seaborn-light.svg">
+    <img src="./assets/tech/seaborn-dark.svg" alt="Seaborn" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/huggingface-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/huggingface-light.svg">
+    <img src="./assets/tech/huggingface-dark.svg" alt="Hugging Face" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/openai-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/openai-light.svg">
+    <img src="./assets/tech/openai-dark.svg" alt="OpenAI" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/gemini-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/gemini-light.svg">
+    <img src="./assets/tech/gemini-dark.svg" alt="Gemini" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/claude-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/claude-light.svg">
+    <img src="./assets/tech/claude-dark.svg" alt="Claude" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/faiss-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/faiss-light.svg">
+    <img src="./assets/tech/faiss-dark.svg" alt="FAISS" width="68" height="78">
   </picture>
 </p>
 
-### 🧩 OOP
+### 🧩 Languages & CS
 
 <p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/c-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/c-light.svg">
-    <img src="./assets/tech/c-dark.svg" alt="C" width="68" height="78">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/cplusplus-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/cplusplus-light.svg">
-    <img src="./assets/tech/cplusplus-dark.svg" alt="C++" width="68" height="78">
-  </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/java-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/tech/java-light.svg">
@@ -177,6 +292,36 @@
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/python-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/tech/python-light.svg">
     <img src="./assets/tech/python-dark.svg" alt="Python" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/cplusplus-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/cplusplus-light.svg">
+    <img src="./assets/tech/cplusplus-dark.svg" alt="C++" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/c-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/c-light.svg">
+    <img src="./assets/tech/c-dark.svg" alt="C" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/javascript-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/javascript-light.svg">
+    <img src="./assets/tech/javascript-dark.svg" alt="JavaScript" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/typescript-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/typescript-light.svg">
+    <img src="./assets/tech/typescript-dark.svg" alt="TypeScript" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/sql-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/sql-light.svg">
+    <img src="./assets/tech/sql-dark.svg" alt="SQL" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/bash-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/bash-light.svg">
+    <img src="./assets/tech/bash-dark.svg" alt="Bash" width="68" height="78">
   </picture>
 </p>
 
@@ -194,19 +339,79 @@
     <img src="./assets/tech/github-dark.svg" alt="GitHub" width="68" height="78">
   </picture>
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/githubactions-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/githubactions-light.svg">
+    <img src="./assets/tech/githubactions-dark.svg" alt="GitHub Actions" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/githubpages-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/githubpages-light.svg">
+    <img src="./assets/tech/githubpages-dark.svg" alt="GitHub Pages" width="68" height="78">
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/vscode-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/tech/vscode-light.svg">
     <img src="./assets/tech/vscode-dark.svg" alt="VS Code" width="68" height="78">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/api-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/api-light.svg">
-    <img src="./assets/tech/api-dark.svg" alt="API" width="68" height="78">
-  </picture>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/hoppscotch-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/tech/hoppscotch-light.svg">
     <img src="./assets/tech/hoppscotch-dark.svg" alt="Hoppscotch" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/postman-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/postman-light.svg">
+    <img src="./assets/tech/postman-dark.svg" alt="Postman" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/docker-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/docker-light.svg">
+    <img src="./assets/tech/docker-dark.svg" alt="Docker" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/npm-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/npm-light.svg">
+    <img src="./assets/tech/npm-dark.svg" alt="npm" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/eslint-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/eslint-light.svg">
+    <img src="./assets/tech/eslint-dark.svg" alt="ESLint" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/cloudinary-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/cloudinary-light.svg">
+    <img src="./assets/tech/cloudinary-dark.svg" alt="Cloudinary" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/mapbox-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/mapbox-light.svg">
+    <img src="./assets/tech/mapbox-dark.svg" alt="Mapbox" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/vercel-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/vercel-light.svg">
+    <img src="./assets/tech/vercel-dark.svg" alt="Vercel" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/render-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/render-light.svg">
+    <img src="./assets/tech/render-dark.svg" alt="Render" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/antigravity-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/antigravity-light.svg">
+    <img src="./assets/tech/antigravity-dark.svg" alt="Antigravity" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/codex-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/codex-light.svg">
+    <img src="./assets/tech/codex-dark.svg" alt="Codex" width="68" height="78">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/figma-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech/figma-light.svg">
+    <img src="./assets/tech/figma-dark.svg" alt="Figma" width="68" height="78">
   </picture>
 </p>
 

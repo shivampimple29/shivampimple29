@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="78" viewBox="0 0 68 78">
+  <rect x="0.5" y="0.5" width="67" height="77" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <svg x="16" y="9" width="36" height="36" viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet" fill="#5393fe">
+    <path d="M4.3934 4.5c.6837-.4317 1.1379-1.194 1.1379-2.0625C5.5313 1.0913 4.4398 0 3.0938 0 1.7475 0 .6563 1.0913.6563 2.4375c0 .7805.3668 1.4753.9375 1.9214V24h3v-3h17.5126c.6834 0 1.2373-.554 1.2373-1.2373a1.237 1.237 0 0 0-.1066-.5027l-2.8934-6.51 2.8934-6.51a1.237 1.237 0 0 0 .1066-.5026c0-.6834-.5539-1.2374-1.2373-1.2374Z"/>
+  </svg>
+  <text x="34" y="63" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="500" fill="#c9d1d9">Font Awesome</text>
+</svg>

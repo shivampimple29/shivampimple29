@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="78" viewBox="0 0 68 78">
+  <rect x="0.5" y="0.5" width="67" height="77" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <svg x="16" y="9" width="36" height="36" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet">
+    <path fill="#1FA6CA" d="M.2 68.6V13.4L48 41v18.4L16.1 41v36.8L.2 68.6z"/><path fill="#1C7FB6" d="M48 41l47.9-27.6v55.3L64 87l-16-9.2 32-18.4V41L48 59.4V41z"/><path fill="#1FA6CA" d="M48 77.8v18.4l32 18.4V96.2L48 77.8z"/><path fill="#1C7FB6" d="M80 114.6L127.8 87V50.2l-16 9.2v18.4L80 96.2v18.4zM111.9 41V22.6l16-9.2v18.4l-16 9.2z"/>
+  </svg>
+  <text x="34" y="63" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="500" fill="#c9d1d9">Material UI</text>
+</svg>
