@@ -1,6 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="68" height="78" viewBox="0 0 68 78">
+  <style id="card-anim">
+    @keyframes techAnim {
+      0%, 100% { transform: translateX(-1.5px) skewX(-2deg); }
+      50% { transform: translateX(1.5px) skewX(2deg); }
+    }
+    .tech-anim { transform-box: fill-box; transform-origin: center; animation: techAnim 3.4s ease-in-out infinite; }
+    .tech-anim { animation-delay: -1.1s; }
+  </style>
   <rect x="0.5" y="0.5" width="67" height="77" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-  <svg x="16" y="9" width="36" height="36" viewBox="0 0 158.4 151.077966" preserveAspectRatio="xMidYMid meet">
+  <svg x="16" y="9" width="36" height="36" viewBox="0 0 158.4 151.077966" preserveAspectRatio="xMidYMid meet" overflow="visible">
+    <g class="tech-anim">
     <metadata>
   <rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -4941,6 +4950,7 @@ z
 "/>
   </clipPath>
  </defs>
+  </g>
   </svg>
   <text x="34" y="63" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="500" fill="#1f2328">Seaborn</text>
 </svg>

@@ -1,7 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="68" height="78" viewBox="0 0 68 78">
+  <style id="card-anim">
+    @keyframes techAnim {
+      0%, 100% { transform: translateY(1px) scale(0.96); opacity: 0.9; }
+      50% { transform: translateY(-2px) scale(1.04); opacity: 1; }
+    }
+    .tech-anim { transform-box: fill-box; transform-origin: center; animation: techAnim 3s ease-in-out infinite; }
+    .tech-anim { animation-delay: -1.6s; }
+  </style>
   <rect x="0.5" y="0.5" width="67" height="77" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-  <svg x="16" y="9" width="36" height="36" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" fill="#000000">
+  <svg x="16" y="9" width="36" height="36" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet" fill="#000000" overflow="visible">
+    <g class="tech-anim">
     <path d="M64.002 8.576 128 119.424H0Zm0 0"/>
+  </g>
   </svg>
   <text x="34" y="63" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="500" fill="#1f2328">Vercel</text>
 </svg>
