@@ -50,7 +50,7 @@
 
 ## 🛠️ Tech Stack
 
-### 🎨 Frontend
+### Frontend
 
 <p align="left">
   <picture>
@@ -125,7 +125,7 @@
   </picture>
 </p>
 
-### ⚙️ Backend & Databases
+### Backend & Databases
 
 <p align="left">
   <picture>
@@ -200,7 +200,7 @@
   </picture>
 </p>
 
-### 🤖 AI & ML
+### AI & ML
 
 <p align="left">
   <picture>
@@ -280,7 +280,7 @@
   </picture>
 </p>
 
-### 🧩 Languages & CS
+### Languages & CS
 
 <p align="left">
   <picture>
@@ -325,7 +325,7 @@
   </picture>
 </p>
 
-### 🧰 Tools & Platforms
+### Tools & Platforms
 
 <p align="left">
   <picture>
