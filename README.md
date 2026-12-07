@@ -215,9 +215,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-shivam29s-projects.vercel.app/api?username=shivampimple29&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950&border_radius=8&cache_seconds=86400">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-shivam29s-projects.vercel.app/api?username=shivampimple29&show_icons=true&bg_color=ffffff&border_color=d0d7de&title_color=0969da&text_color=1f2328&icon_color=1a7f37&border_radius=8&cache_seconds=86400">
-    <img alt="Shivam's GitHub Stats" src="https://github-readme-stats-shivam29s-projects.vercel.app/api?username=shivampimple29&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950&border_radius=8&cache_seconds=86400" height="160" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/github-stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats/github-stats-light.svg">
+    <img alt="Shivam's GitHub Stats" src="./assets/stats/github-stats-dark.svg" height="160" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-shivam29s-projects.vercel.app/api/top-langs/?username=shivampimple29&layout=compact&card_width=467&langs_count=6&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&border_radius=8&hide_border=false&cache_seconds=86400">
