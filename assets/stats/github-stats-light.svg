@@ -29,7 +29,7 @@
     .rank-circle {
       stroke: #0969da;
       stroke-dasharray: 251.3274;
-      stroke-dashoffset: 174.92;
+      stroke-dashoffset: 175.37;
       fill: none;
       stroke-width: 6;
       stroke-linecap: round;
